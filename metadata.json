@@ -1,0 +1,6 @@
+{
+  "name": "Quang House AI Visualization",
+  "description": "A premium AI-assisted architectural visualization case study transforming 2D floor plans into 3D renders, exterior concepts, and cinematic video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

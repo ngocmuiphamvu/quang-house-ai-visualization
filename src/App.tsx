@@ -1,6 +1,5 @@
 import React from 'react';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
-import { assets } from './assetsConfig';
 
 // Components
 import Navbar from './components/Navbar';
@@ -28,7 +27,7 @@ export const App: React.FC = () => {
           {/* Open Graph Meta Tags */}
           <meta property="og:title" content="Quang House AI Visualization | Trực quan hóa kiến trúc bằng AI" />
           <meta property="og:description" content="Hồ sơ case study trình bày quy trình dùng AI để chuyển bản vẽ mặt bằng 2D thành phối cảnh 3D, ngoại thất và video cinematic cho nhà phố 6 tầng." />
-          <meta property="og:image" content={assets.hero} />
+          <meta property="og:image" content="/assets/Phối cảnh nhà anh Quang/Bối cảnh thực tế ban đêm.png" />
           <meta property="og:type" content="website" />
           <meta property="og:site_name" content="Quang House AI Studies" />
           
@@ -36,7 +35,7 @@ export const App: React.FC = () => {
           <meta name="twitter:card" content="summary_large_image" />
           <meta name="twitter:title" content="Quang House AI Visualization | Trực quan hóa kiến trúc bằng AI" />
           <meta name="twitter:description" content="Hồ sơ case study trình bày quy trình dùng AI để chuyển bản vẽ mặt bằng 2D thành phối cảnh 3D, ngoại thất và video cinematic cho nhà phố 6 tầng." />
-          <meta name="twitter:image" content={assets.hero} />
+          <meta name="twitter:image" content="/assets/Phối cảnh nhà anh Quang/Bối cảnh thực tế ban đêm.png" />
         </Helmet>
 
         {/* Global Page Skeleton */}
